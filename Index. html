@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio | Neng Siti Patimah</title>
+<style>
+:root{--blue:#168bd0;--navy:#14243a;--pale:#eaf7ff;--ink:#263445;--muted:#667789}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fbfe;line-height:1.65}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e5eef5;z-index:5}
+nav{max-width:1050px;margin:auto;padding:15px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.brand{font-weight:800;color:var(--blue);font-size:1.15rem}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.92rem}
+main{max-width:1050px;margin:auto;padding:30px 22px 70px}
+.hero{min-height:570px;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:50px;padding:55px 0}
+.avatar-wrap{display:flex;justify-content:center}
+.avatar{width:260px;height:260px;border-radius:50%;background:linear-gradient(140deg,#0788cb,#65c9ee);display:grid;place-items:center;color:white;font-size:4.2rem;font-weight:700;box-shadow:0 18px 45px #168bd033;border:9px solid white}
+.tag{display:inline-block;background:var(--pale);color:#0876b7;padding:7px 15px;border-radius:30px;font-size:.83rem;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.08;margin:18px 0;color:var(--navy);letter-spacing:-.04em}
+h1 span{color:var(--blue)}.intro{font-size:1.1rem;color:var(--muted);max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 19px;border-radius:12px;background:var(--blue);color:white;text-decoration:none;font-weight:700}
+.btn.secondary{background:white;color:var(--blue);border:1px solid #cce8f8}
+section{padding:55px 0;border-top:1px solid #e5eef5}
+.kicker{color:var(--blue);font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:2rem;color:var(--navy);margin:5px 0 22px}
+.card{background:white;border:1px solid #e6eff5;border-radius:20px;padding:24px;box-shadow:0 10px 30px #1c4d6a08}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.info{display:flex;gap:14px;align-items:flex-start}.dot{width:42px;height:42px;border-radius:13px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-weight:800;flex:none}
+.muted{color:var(--muted)}.skill-list{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:9px 14px;border-radius:30px;background:var(--pale);color:#176b9c;font-size:.9rem}
+.note{font-size:.9rem;color:var(--muted);background:#f5f9fc;border-left:3px solid var(--blue);padding:12px 15px;border-radius:0 10px 10px 0}
+.contact a{color:var(--blue);text-decoration:none;font-weight:700}
+footer{text-align:center;color:var(--muted);padding:25px;border-top:1px solid #e5eef5;font-size:.9rem}
+@media(max-width:720px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{grid-template-columns:1fr;text-align:center;gap:25px;padding:38px 0}.avatar{width:190px;height:190px;font-size:3.2rem}.intro{margin:auto}.actions{justify-content:center}.grid{grid-template-columns:1fr}section{padding:40px 0}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">SITI PATIMAH.</div><div><a href="#tentang">Tentang</a><a href="#pendidikan">Pendidikan</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></div></nav></header>
+<main>
+<section class="hero" style="border:0">
+ <div class="avatar-wrap"><div class="avatar" aria-label="Inisial SP">SP</div></div>
+ <div>
+  <span class="tag">SISWI SMA · CALON LULUSAN</span>
+  <h1>Halo, saya <span>Neng Siti Patimah</span></h1>
+  <p class="intro">Saya sedang menempuh pendidikan di kelas XII dan mempersiapkan diri untuk memasuki dunia kerja. Saya ingin terus belajar, mengembangkan kemampuan, serta mendapatkan pengalaman baru di lingkungan kerja yang positif.</p>
+  <div class="actions"><a class="btn" href="#kontak">Hubungi Saya</a><a class="btn secondary" href="#tentang">Lihat Profil</a></div>
+ </div>
+</section>
+<section id="tentang">
+ <div class="kicker">Perkenalan</div><h2>Tentang Saya</h2>
+ <div class="card"><p>Saya adalah siswi kelas XII yang memiliki kemauan untuk belajar dan mengembangkan diri. Saya tertarik untuk memperoleh pengalaman kerja setelah menyelesaikan pendidikan SMA. Saya terbuka untuk mempelajari tugas baru, mengikuti arahan, dan bekerja sama dengan orang lain.</p><p class="note">Bagian ini merupakan draf profil awal. Silakan sesuaikan dengan sifat dan kemampuan yang paling menggambarkan diri sendiri.</p></div>
+</section>
+<section id="pendidikan">
+ <div class="kicker">Latar Belakang</div><h2>Pendidikan</h2>
+ <div class="card info"><div class="dot">01</div><div><strong>SMA — Kelas XII-6</strong><div class="muted">Sedang menempuh pendidikan menengah atas</div><div class="muted">Nama sekolah: tambahkan nama sekolah</div><div class="muted">Tahun: tambahkan tahun masuk–lulus</div></div></div>
+</section>
+<section id="keahlian">
+ <div class="kicker">Pengembangan Diri</div><h2>Keahlian</h2>
+ <div class="card">
+  <p class="muted">Tambahkan kemampuan yang benar-benar kamu kuasai. Contoh di bawah ini bisa diganti atau dihapus.</p>
+  <div class="skill-list"><span class="skill">Komunikasi dasar</span><span class="skill">Kerja sama</span><span class="skill">Kemauan belajar</span><span class="skill">Microsoft Word — sesuaikan</span><span class="skill">Canva — sesuaikan</span></div>
+ </div>
+</section>
+<section id="pengalaman">
+ <div class="kicker">Kegiatan</div><h2>Pengalaman</h2>
+ <div class="card"><p>Saat ini belum ada pengalaman kerja formal yang dicantumkan. Kamu bisa menambahkan pengalaman kepanitiaan, organisasi, kegiatan sekolah, tugas kelompok, atau kegiatan sukarela jika memang pernah diikuti.</p></div>
+</section>
+<section id="kontak">
+ <div class="kicker">Mari Terhubung</div><h2>Kontak</h2>
+ <div class="grid contact">
+  <div class="card"><div class="muted">Email</div><strong>Tambahkan alamat email</strong></div>
+  <div class="card"><div class="muted">Nomor WhatsApp</div><strong>Tambahkan nomor yang ingin digunakan</strong></div>
+  <div class="card"><div class="muted">Domisili</div><strong>Tambahkan kota/kabupaten</strong></div>
+  <div class="card"><div class="muted">LinkedIn / Instagram profesional</div><strong>Tambahkan tautan jika ada</strong></div>
+ </div>
+ <p class="note" style="margin-top:18px">Demi keamanan, jangan cantumkan alamat rumah lengkap atau data pribadi sensitif di website publik.</p>
+</section>
+</main>
+<footer>© 2026 Neng Siti Patimah · Personal Portfolio</footer>
+</body>
+</html>
